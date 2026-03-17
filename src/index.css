@@ -3,3 +3,11 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+body {
+    background-color: rgb(196, 196, 197);
+}
+
+.wrapper {
+    min-height: calc(100vh - 56px - 40px);
+}
