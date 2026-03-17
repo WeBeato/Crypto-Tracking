@@ -1,7 +1,19 @@
+import Footer from "./components/ui/Footer";
+import Navbar from "./components/ui/Navbar";
+
 function App() {
   return (
     <div className="App">
-      <h3>Webeato</h3>
+      {/* Navbar */}
+      <Navbar />
+
+      {/* Wrapper */}
+      <div className="wrapper">
+        <h2>wrapper</h2>
+      </div>
+
+      {/* footer */}
+      <Footer />
     </div>
   );
 }
