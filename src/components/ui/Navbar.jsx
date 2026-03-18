@@ -6,7 +6,9 @@ import { useRef } from "react";
 export default function Navbar() {
   const btnToggleRef = useRef();
   const toggleMenu = () => {
-    btnToggleRef.current.click();
+    if (window.innerWidth < 992) {
+      btnToggleRef.current.click();
+    }
   };
 
   return (
